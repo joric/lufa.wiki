@@ -1,5 +1,9 @@
 Welcome to the lufa wiki!
 
+See README here:
+
+* https://github.com/joric/lufa/tree/promicro/Bootloaders/MassStorage
+
 How to wire USBASP programmer:
 
 ![](https://i.imgur.com/RFCezDY.jpg)
